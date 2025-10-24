@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Raleway", sans-serif;
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+}
+
+.screen {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  transition: transform 1s ease-in-out;
+}
+
+#welcome-screen {
+  background: linear-gradient(to bottom, #e6e6e6 60%, #0d73c7 40%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+}
+
+#welcome-screen .logo h1 {
+  font-weight: 700;
+  color: #0a2b40;
+  font-size: 2rem;
+}
+
+#welcome-screen .logo span {
+  color: #0a2b40;
+  font-weight: 700;
+}
+
+.welcome-text {
+  margin-top: 10px;
+  font-style: italic;
+  color: #0a2b40;
+  font-size: 1.2rem;
+}
+
+.arrow {
+  font-size: 2rem;
+  margin-top: 30px;
+  animation: bounce 1.2s infinite;
+  color: #0a2b40;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.continue {
+  color: white;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+/* Tela de login */
+#login-screen {
+  background: #0d73c7;
+  color: white;
+  transform: translateY(100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-box {
+  background: #0d73c7;
+  width: 90%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.login-box h2 {
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  text-align: left;
+  font-size: 0.9rem;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #ddd;
+  font-size: 1rem;
+}
+
+.forgot {
+  font-size: 0.85rem;
+  color: #fff;
+  text-align: left;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: #0a2b40;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #09385c;
+}
+
+.secondary {
+  margin-top: 10px;
+}
+
+.new {
+  margin-top: 20px;
+}
+
+/* Animação de transição */
+#welcome-screen.hide {
+  transform: translateY(-100%);
+}
+
+#login-screen.show {
+  transform: translateY(0);
+}
